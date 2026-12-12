@@ -9,6 +9,9 @@ import sitemap from "@astrojs/sitemap";
 // https://astro.build/config
 export default defineConfig({
   site: "https://hydroizolaceplza.cz",
+  // Astro 7 defaults compressHTML to "jsx", which drops spaces between inline
+  // elements. Keep the Astro 6 HTML whitespace behavior.
+  compressHTML: true,
   vite: {
     plugins: [tailwindcss()],
   },
